@@ -1,1 +1,0 @@
-import{s as o}from"./index-N231hGSv.js";const s="collateralized_loans";async function n({activeOnly:r=!1}={}){let e=o.from(s).select("*");r&&(e=e.eq("is_active",!0));const{data:t,error:a}=await e.order("loan_name");if(a)throw a;return t||[]}export{n as g};
