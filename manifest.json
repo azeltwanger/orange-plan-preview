@@ -1,0 +1,17 @@
+{
+  "name": "Orange Plan",
+  "short_name": "Orange Plan",
+  "description": "Bitcoin Financial Planning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "/bitcoin-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
